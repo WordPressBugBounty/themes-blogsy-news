@@ -1,0 +1,10 @@
+= 1.0.2 - 26 June 2026  =
+* Stories heading style issue fixed.
+* Stories section is enable by default.
+
+= 1.0.1 - 22 May 2026  =
+* Fixed: Category and tag selection for Hero in customizer.
+* Fixed: Style issues.
+
+= 1.0.0 - 18 May 2026  =
+* Initial release 🚀
